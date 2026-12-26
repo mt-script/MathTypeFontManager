@@ -1,0 +1,10 @@
+# Documentation is UTF-8. Retain original script bytes, BOM and line endings.
+*.md text eol=lf
+VERSION text eol=lf
+*.jsx -text
+*.jsxinc -text
+*.version -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
